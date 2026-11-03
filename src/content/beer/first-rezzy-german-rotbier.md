@@ -9,6 +9,6 @@ description: >
 tap: true
 tap_loc: 5
 canned: true
-logo: /upload/draft-only.svg
+logo: /upload/beer-icons_firstrezzy.svg
 tags: beer
 ---
