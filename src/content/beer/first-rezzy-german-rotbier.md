@@ -6,9 +6,9 @@ description: >
 
 
   Rotbier translates to red beer. This beer pours ruby red hue and has bready, malty, slightly nuttiness flavor. 
-tap: false
-tap_loc: 9
-canned: false
+tap: true
+tap_loc: 12
+canned: true
 logo: /upload/draft-only.svg
 tags: beer
 ---
