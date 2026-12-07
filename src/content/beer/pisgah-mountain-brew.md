@@ -7,7 +7,7 @@ description: |-
   A light refreshing lager made for drinkability.
 tap: true
 tap_loc: 4
-canned: true
+canned: false
 page_description: ""
 logo: /upload/icon_pisgah-mountain-brew.svg
 images:
