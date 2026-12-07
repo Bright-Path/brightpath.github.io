@@ -1,14 +1,14 @@
 ---
 name: Schwarzbier
-abv: 3.8%
+abv: 4.2%
 description: |-
   Dark | Roast | Clean
 
   A German style black lager. With notes of chocolate, roast, and coffee.
-tap: false
-tap_loc: 6
-canned: false
-logo: /upload/draft-only.svg
+tap: true
+tap_loc: 8
+canned: true
+logo: /upload/beer-icons_firetower.png
 images:
   - image: /upload/schwarzbier.jpg
 tags: beer
